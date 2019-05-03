@@ -32,6 +32,12 @@ git push
 
 ## Create the release
 
+Before building the JavaScript bundle, make sure dependencies are up to date:
+
+```bash
+npm install
+```
+
 Call the script to create the archive:
 
 ```bash
